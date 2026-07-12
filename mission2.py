@@ -1,5 +1,6 @@
-name = "Dan"
-age = 30
+age = int(input("How old are you? "))
 
-print(name)
 print(age)
+print(age + 5)
+print(age * 2)
+print(age / 2)
